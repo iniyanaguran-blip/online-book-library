@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Book Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📚 Online Book Library</h1>
+    <p>Your favourite books, all in one place</p>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <h2>Welcome to Your Library!</h2>
+      <p>Discover, organize and enjoy reading.</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <h3>Total Books</h3>
+        <p id="totalBooks">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Favourites</h3>
+        <p id="totalFavorites">0</p>
+      </div>
+    </section>
+
+    <section class="add-section">
+      <h2>Add a New Book</h2>
+
+      <form id="bookForm">
+        <input
+          type="text"
+          id="bookTitle"
+          placeholder="Book title"
+          maxlength="80"
+          required
+        >
+
+        <input
+          type="text"
+          id="bookAuthor"
+          placeholder="Author name"
+          maxlength="60"
+          required
+        >
+
+        <select id="bookCategory" required>
+          <option value="">Select category</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Science">Science</option>
+          <option value="Technology">Technology</option>
+          <option value="Education">Education</option>
+          <option value="Biography">Biography</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <button type="submit">+ Add Book</button>
+      </form>
+    </section>
+
+    <section class="library-section">
+
+      <h2>My Book Collection</h2>
+
+      <div class="filters">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search books or authors..."
+        >
+
+        <select id="categoryFilter">
+          <option value="All">All Categories</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Science">Science</option>
+          <option value="Technology">Technology</option>
+          <option value="Education">Education</option>
+          <option value="Biography">Biography</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <button id="favoritesFilter" type="button">
+          ❤️ Favourites
+        </button>
+      </div>
+
+      <div id="bookList" class="book-grid"></div>
+
+      <p id="emptyMessage">
+        No books found. Add your first book!
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Online Book Library | Created by Me</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
